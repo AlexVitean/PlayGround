@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aetherbound — Небесный торговец</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <div id="topbar">
+    <div class="brand"><span class="brand-mark">✦</span><div><b>AETHERBOUND</b><small>НЕБЕСНЫЙ ТОРГОВЕЦ</small></div></div>
+    <div class="resources">
+      <div class="res"><span class="coin">◉</span><span id="gold">320</span></div>
+      <div class="res"><span class="cargo">▰</span><span id="cargo">3 / 12</span></div>
+      <div class="res"><span class="fuel">◆</span><span id="fuel">100%</span></div>
+    </div>
+  </div>
+
+  <aside id="questPanel">
+    <div class="panel-title"><span>КОРАБЕЛЬНЫЙ ЖУРНАЛ</span><b id="questCount">1/3</b></div>
+    <div id="quests"></div>
+  </aside>
+
+  <aside id="infoPanel">
+    <div class="portrait"><canvas id="portrait" width="72" height="72"></canvas></div>
+    <div><small>КАПИТАН</small><b>Лейлора Вейл</b></div>
+  </aside>
+
+  <div id="dockPanel">
+    <div class="dockHead"><div><small id="dockKicker">ПОСЕЛЕНИЕ</small><h2 id="dockName">ОСТРОВ АЗУР</h2></div><button id="closeDock">×</button></div>
+    <div id="dockBody"></div>
+  </div>
+
+  <div id="toast"></div>
+
+  <div id="controls"><span><b>WASD</b> полёт</span><span><b>E</b> посадка</span><span><b>F</b> пушка</span><span><b>M</b> карта</span></div>
+  <div id="mapOverlay"><canvas id="mapCanvas" width="900" height="620"></canvas><div class="mapTitle">КАРТА НЕБЕСНОГО АРХИПЕЛАГА</div></div>
+
+  <script src="game.js"></script>
+</body>
+</html>

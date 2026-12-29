@@ -35,7 +35,37 @@
 
   <div id="toast"></div>
 
+  <button id="pauseBtn" class="pause-btn" aria-label="Пауза">Ⅱ</button>
   <div id="controls"><span><b>WASD</b> полёт</span><span><b>E</b> посадка</span><span><b>F</b> пушка</span><span><b>M</b> карта</span></div>
+
+  <div id="touchControls" aria-label="Сенсорное управление">
+    <div class="touch-pad">
+      <button data-key="w" class="touch-up">▲</button>
+      <button data-key="a" class="touch-left">◀</button>
+      <button data-key="s" class="touch-down">▼</button>
+      <button data-key="d" class="touch-right">▶</button>
+    </div>
+    <div class="touch-actions">
+      <button data-action="fire" class="touch-fire">FIRE</button>
+      <button data-action="dock" class="touch-dock">E</button>
+      <button data-action="map" class="touch-map">MAP</button>
+    </div>
+  </div>
+
+  <div id="pauseOverlay" class="pause-overlay">
+    <section class="pause-card">
+      <div class="pause-seal">✦</div>
+      <small>НЕБЕСНЫЙ ФЛОТ</small>
+      <h1>ПОЛЁТ ПРИОСТАНОВЛЕН</h1>
+      <button id="resumeBtn" class="pause-action primary">ПРОДОЛЖИТЬ ПОЛЁТ</button>
+      <button id="restartBtn" class="pause-action">ВЕРНУТЬСЯ В ГАРАНЬ</button>
+      <div class="pause-options">
+        <label><span>Звук ветра</span><input id="soundToggle" type="checkbox" checked></label>
+        <label><span>Подсказки</span><input id="tipsToggle" type="checkbox" checked></label>
+      </div>
+    </section>
+  </div>
+
   <div id="mapOverlay"><canvas id="mapCanvas" width="900" height="620"></canvas><div class="mapTitle">КАРТА НЕБЕСНОГО АРХИПЕЛАГА</div></div>
 
   <script src="game.js"></script>
